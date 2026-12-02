@@ -46,6 +46,7 @@ This repo is to backtrack my problems i solved in leetcode
 | [0610-triangle-judgement](https://github.com/bsvinuu/Leetcode/tree/main/0610-triangle-judgement/) | Easy |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/bsvinuu/Leetcode/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/bsvinuu/Leetcode/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/bsvinuu/Leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
