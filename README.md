@@ -43,6 +43,7 @@ This repo is to backtrack my problems i solved in leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0180-consecutive-numbers](https://github.com/bsvinuu/Leetcode/tree/main/0180-consecutive-numbers/) | Medium |
+| [0584-find-customer-referee](https://github.com/bsvinuu/Leetcode/tree/main/0584-find-customer-referee/) | Easy |
 | [0610-triangle-judgement](https://github.com/bsvinuu/Leetcode/tree/main/0610-triangle-judgement/) | Easy |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/bsvinuu/Leetcode/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/bsvinuu/Leetcode/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
